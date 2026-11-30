@@ -10,6 +10,9 @@ Python 3.11 oder neuer. Im Repo:
 pip config set global.extra-index-url https://artifacts.editshare.com/artifactory/api/pypi/editshare-pypi-public/simple
 pip install -e ".[build]"
 python marathon/build_restore.py
+
+pip install "es-restore @ git+https://github.com/PROGRESS-MAM/ES-Restore.git" 
+
 ```
 
 Für den Build `marathon/cred.env` lokal anlegen:
